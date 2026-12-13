@@ -1,0 +1,10 @@
+# 构建产物
+build/
+.gradle/
+run/
+# 本地联调用的第三方 JAR（不发布，见 README「构建与测试」）
+libs/*.jar
+# 编辑器
+.idea/
+*.iml
+artifacts/
