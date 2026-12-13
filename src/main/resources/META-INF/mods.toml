@@ -1,0 +1,38 @@
+modLoader = "javafml"
+loaderVersion = "[47,)"
+license = "MIT"
+issueTrackerURL = "https://example.invalid/tacz-soundfix/issues"
+
+[[mods]]
+modId = "taczsoundfix"
+version = "${file.jarVersion}"
+displayName = "TACZ Sound Fix"
+authors = "NS"
+description = '''
+Stops TACZ gun sounds (and sounds of TACZ-based addon items such as lrtactical equipment) when they
+no longer belong to anything: switching away from the item that produced them, or interrupting the
+animation that was playing them (inspect cut short by shooting / aiming / charging / unloading).
+
+Client-side only. Does nothing when TACZ is missing or older than 1.2.0.
+'''
+
+[[dependencies.taczsoundfix]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.taczsoundfix]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.21)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.taczsoundfix]]
+modId = "tacz"
+mandatory = false
+versionRange = "[1.2.0,)"
+ordering = "AFTER"
+side = "CLIENT"

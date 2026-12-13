@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ns.taczsoundfix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "plugin": "com.ns.taczsoundfix.mixin.SoundFixMixinPlugin",
+  "refmap": "taczsoundfix.refmap.json",
+  "client": [
+    "AnimationControllerMixin",
+    "ObjectAnimationRunnerMixin",
+    "SoundPlayManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
